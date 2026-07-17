@@ -29,7 +29,7 @@
     "@wordpress/browserslist-config": "^6.50.0",
     "autoprefixer": "^10.5.2",
     "browserslist": "^4.28.5",
-    "postcss": "^8.5.16",
+    "postcss": "^8.5.19",
     "postcss-nesting": "^14.0.0",
     "prettier": "^3.9.5",
     "vite": "^8.1.4"
